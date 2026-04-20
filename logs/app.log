@@ -1,0 +1,1882 @@
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET /test-api/ HTTP/1.1" 500 59
+"GET /favicon.ico HTTP/1.1" 500 59
+/Users/tejasrireddyanugula/Desktop/myproject/myproject/settings.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+/Users/tejasrireddyanugula/Desktop/myproject/myproject/settings.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/tejasrireddyanugula/Desktop/myproject/contacts/views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+/Users/tejasrireddyanugula/Desktop/myproject/myproject/settings.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+/Users/tejasrireddyanugula/Desktop/myproject/myproject/settings.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET /test-api/ HTTP/1.1" 500 59
+"GET /favicon.ico HTTP/1.1" 500 59
+/Users/tejasrireddyanugula/Desktop/myproject/myproject/settings.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/tejasrireddyanugula/Desktop/myproject/contacts/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/tejasrireddyanugula/Desktop/myproject/utils/response.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Session data corrupted
+Test API called
+Internal Server Error: /test-api/
+Traceback (most recent call last):
+  File "/Users/tejasrireddyanugula/Desktop/myproject/venv/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tejasrireddyanugula/Desktop/myproject/venv/lib/python3.11/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/Users/tejasrireddyanugula/Desktop/myproject/venv/lib/python3.11/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tejasrireddyanugula/Desktop/myproject/venv/lib/python3.11/site-packages/rest_framework/response.py", line 74, in rendered_content
+    ret = renderer.render(self.data, accepted_media_type, context)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tejasrireddyanugula/Desktop/myproject/venv/lib/python3.11/site-packages/rest_framework/renderers.py", line 749, in render
+    template = loader.get_template(self.template)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tejasrireddyanugula/Desktop/myproject/venv/lib/python3.11/site-packages/django/template/loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: rest_framework/api.html
+"GET /test-api/ HTTP/1.1" 500 77017
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 2521
+/Users/tejasrireddyanugula/Desktop/myproject/myproject/settings.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/tejasrireddyanugula/Desktop/myproject/myproject/urls.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/tejasrireddyanugula/Desktop/myproject/contacts/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/tejasrireddyanugula/Desktop/myproject/utils/response.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Session data corrupted
+Test API called
+"GET /test-api/ HTTP/1.1" 200 53
+/Users/tejasrireddyanugula/Desktop/myproject/contacts/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/tejasrireddyanugula/Desktop/myproject/myproject/urls.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+/Users/tejasrireddyanugula/Desktop/myproject/contacts/views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Session data corrupted
+Error test API called
+Internal Server Error: /error-test/
+"GET /error-test/ HTTP/1.1" 500 62
+/Users/tejasrireddyanugula/Desktop/myproject/myproject/settings.py changed, reloading.
+[2026-04-15 08:20:52,164] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-04-15 08:21:53,112] INFO django.utils.autoreload: /Users/tejasrireddyanugula/Desktop/myproject/myproject/urls.py changed, reloading.
+[2026-04-15 08:21:53,564] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-04-15 08:22:00,643] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-04-15 08:22:20,108] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-04-15 08:22:42,239] WARNING django.security.SuspiciousSession: Session data corrupted
+[2026-04-15 08:22:42,240] INFO app: Test API called
+[2026-04-15 08:22:42,240] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-15 08:22:42,286] WARNING django.request: Not Found: /favicon.ico
+[2026-04-15 08:22:42,287] WARNING django.server: "GET /favicon.ico HTTP/1.1" 404 2675
+[2026-04-15 08:22:51,487] WARNING django.security.SuspiciousSession: Session data corrupted
+[2026-04-15 08:22:51,488] INFO app: Error test API called
+[2026-04-15 08:22:51,490] ERROR django.request: Internal Server Error: /error-test/
+[2026-04-15 08:22:51,490] ERROR django.server: "GET /error-test/ HTTP/1.1" 500 62
+[2026-04-16 00:48:21,463] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-04-16 00:48:51,440] WARNING django.request: Not Found: /
+[2026-04-16 00:48:51,440] WARNING django.server: "GET / HTTP/1.1" 404 2624
+[2026-04-16 00:48:51,487] WARNING django.request: Not Found: /favicon.ico
+[2026-04-16 00:48:51,488] WARNING django.server: "GET /favicon.ico HTTP/1.1" 404 2675
+[2026-04-16 00:49:08,173] WARNING django.request: Not Found: /contacts/
+[2026-04-16 00:49:08,174] WARNING django.server: "GET /contacts/ HTTP/1.1" 404 2669
+[2026-04-16 00:50:37,389] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-04-16 00:50:53,683] WARNING django.security.SuspiciousSession: Session data corrupted
+[2026-04-16 00:50:53,692] INFO django.server: "GET /admin/ HTTP/1.1" 302 0
+[2026-04-16 00:50:53,695] WARNING django.security.SuspiciousSession: Session data corrupted
+[2026-04-16 00:50:53,715] INFO django.server: "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4178
+[2026-04-16 00:50:53,747] INFO django.server: "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+[2026-04-16 00:50:53,748] INFO django.server: "GET /static/admin/css/login.css HTTP/1.1" 200 951
+[2026-04-16 00:50:53,748] INFO django.server: "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+[2026-04-16 00:50:53,748] INFO django.server: "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2808
+[2026-04-16 00:50:53,751] INFO django.server: "GET /static/admin/css/responsive.css HTTP/1.1" 200 16565
+[2026-04-16 00:50:53,751] INFO django.server: "GET /static/admin/css/base.css HTTP/1.1" 200 22120
+[2026-04-16 00:50:53,756] INFO django.server: "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+[2026-04-16 00:52:15,770] WARNING django.security.SuspiciousSession: Session data corrupted
+[2026-04-16 00:52:16,169] INFO django.server: "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4367
+[2026-04-16 00:52:37,201] WARNING django.security.SuspiciousSession: Session data corrupted
+[2026-04-16 00:52:37,589] INFO django.server: "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4357
+[2026-04-16 00:52:48,089] WARNING django.security.SuspiciousSession: Session data corrupted
+[2026-04-16 00:52:48,469] INFO django.server: "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4357
+[2026-04-16 00:54:28,355] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-04-16 00:54:47,807] WARNING django.security.SuspiciousSession: Session data corrupted
+[2026-04-16 00:54:47,815] INFO django.server: "GET /admin/ HTTP/1.1" 302 0
+[2026-04-16 00:54:47,821] WARNING django.security.SuspiciousSession: Session data corrupted
+[2026-04-16 00:54:47,842] INFO django.server: "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4178
+[2026-04-16 00:55:28,073] WARNING django.security.SuspiciousSession: Session data corrupted
+[2026-04-16 00:55:28,460] INFO django.server: "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+[2026-04-16 00:55:28,472] INFO django.server: "GET /admin/ HTTP/1.1" 200 7191
+[2026-04-16 00:55:28,490] INFO django.server: "GET /static/admin/css/dashboard.css HTTP/1.1" 304 0
+[2026-04-16 00:55:28,494] INFO django.server: "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 304 0
+[2026-04-16 00:55:28,494] INFO django.server: "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 304 0
+[2026-04-16 00:56:20,293] INFO django.server: "GET /admin/contacts/contact/ HTTP/1.1" 200 11070
+[2026-04-16 00:56:20,316] INFO django.server: "GET /static/admin/css/changelists.css HTTP/1.1" 200 6878
+[2026-04-16 00:56:20,317] INFO django.server: "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+[2026-04-16 00:56:20,318] INFO django.server: "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9777
+[2026-04-16 00:56:20,318] INFO django.server: "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+[2026-04-16 00:56:20,321] INFO django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+[2026-04-16 00:56:20,321] INFO django.server: "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+[2026-04-16 00:56:20,322] INFO django.server: "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+[2026-04-16 00:56:20,322] INFO django.server: "GET /static/admin/js/actions.js HTTP/1.1" 200 8076
+[2026-04-16 00:56:20,325] INFO django.server: "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+[2026-04-16 00:56:20,327] INFO django.server: "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+[2026-04-16 00:56:20,332] INFO django.server: "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+[2026-04-16 00:56:20,346] INFO django.server: "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 331
+[2026-04-16 00:56:22,444] INFO django.server: "GET /admin/contacts/contact/8/change/ HTTP/1.1" 200 13207
+[2026-04-16 00:56:22,456] INFO django.server: "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 200 586
+[2026-04-16 00:56:22,457] INFO django.server: "GET /static/admin/css/forms.css HTTP/1.1" 200 8525
+[2026-04-16 00:56:22,459] INFO django.server: "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 200 581
+[2026-04-16 00:56:22,459] INFO django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+[2026-04-16 00:56:22,460] INFO django.server: "GET /static/admin/css/widgets.css HTTP/1.1" 200 11973
+[2026-04-16 00:56:22,462] INFO django.server: "GET /static/admin/js/change_form.js HTTP/1.1" 200 606
+[2026-04-16 00:56:26,876] INFO django.server: "GET /admin/contacts/contact/ HTTP/1.1" 200 11070
+[2026-04-16 00:56:31,583] INFO django.server: "GET /admin/contacts/contact/add/ HTTP/1.1" 200 12914
+[2026-04-16 00:56:31,597] INFO django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+[2026-04-16 00:56:37,731] INFO django.server: "GET /admin/contacts/contact/ HTTP/1.1" 200 11070
+[2026-04-16 00:56:39,482] INFO django.server: "GET /admin/contacts/contact/8/change/ HTTP/1.1" 200 13207
+[2026-04-16 00:56:39,497] INFO django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+[2026-04-16 00:56:45,166] INFO django.server: "GET /admin/contacts/contact/add/ HTTP/1.1" 200 12914
+[2026-04-16 00:56:45,178] INFO django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+[2026-04-16 00:57:18,828] INFO django.server: "POST /admin/contacts/contact/add/ HTTP/1.1" 302 0
+[2026-04-16 00:57:18,839] INFO django.server: "GET /admin/contacts/contact/9/change/ HTTP/1.1" 200 13467
+[2026-04-16 00:57:18,855] INFO django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+[2026-04-16 00:57:18,865] INFO django.server: "GET /static/admin/img/icon-yes.svg HTTP/1.1" 200 436
+[2026-04-16 00:57:21,406] INFO django.server: "POST /admin/contacts/contact/9/change/ HTTP/1.1" 302 0
+[2026-04-16 00:57:21,425] INFO django.server: "GET /admin/contacts/contact/add/ HTTP/1.1" 200 13165
+[2026-04-16 00:57:21,440] INFO django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+[2026-04-16 00:57:57,859] INFO django.server: "POST /admin/contacts/contact/add/ HTTP/1.1" 302 0
+[2026-04-16 00:57:57,878] INFO django.server: "GET /admin/contacts/contact/10/change/ HTTP/1.1" 200 13491
+[2026-04-16 00:57:57,894] INFO django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+[2026-04-16 00:58:17,348] WARNING django.request: Method Not Allowed: /create-contact/
+[2026-04-16 00:58:17,348] WARNING django.server: "GET /create-contact/ HTTP/1.1" 405 69
+[2026-04-16 00:58:40,535] INFO app: Test API called
+[2026-04-16 00:58:40,536] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 00:59:09,120] WARNING django.request: Method Not Allowed: /create-contact/
+[2026-04-16 00:59:09,121] WARNING django.server: "GET /create-contact/ HTTP/1.1" 405 69
+[2026-04-16 00:59:10,081] WARNING django.request: Method Not Allowed: /create-contact/
+[2026-04-16 00:59:10,081] WARNING django.server: "GET /create-contact/ HTTP/1.1" 405 69
+[2026-04-16 00:59:10,979] WARNING django.request: Method Not Allowed: /create-contact/
+[2026-04-16 00:59:10,980] WARNING django.server: "GET /create-contact/ HTTP/1.1" 405 69
+[2026-04-16 00:59:11,242] WARNING django.request: Method Not Allowed: /create-contact/
+[2026-04-16 00:59:11,242] WARNING django.server: "GET /create-contact/ HTTP/1.1" 405 69
+[2026-04-16 00:59:11,497] WARNING django.request: Method Not Allowed: /create-contact/
+[2026-04-16 00:59:11,498] WARNING django.server: "GET /create-contact/ HTTP/1.1" 405 69
+[2026-04-16 00:59:11,748] WARNING django.request: Method Not Allowed: /create-contact/
+[2026-04-16 00:59:11,748] WARNING django.server: "GET /create-contact/ HTTP/1.1" 405 69
+[2026-04-16 00:59:11,981] WARNING django.request: Method Not Allowed: /create-contact/
+[2026-04-16 00:59:11,982] WARNING django.server: "GET /create-contact/ HTTP/1.1" 405 69
+[2026-04-16 00:59:22,560] WARNING django.request: Method Not Allowed: /create-contact/
+[2026-04-16 00:59:22,561] WARNING django.server: "GET /create-contact/ HTTP/1.1" 405 69
+[2026-04-16 00:59:27,481] WARNING django.request: Method Not Allowed: /create-contact/
+[2026-04-16 00:59:27,481] WARNING django.server: "GET /create-contact/ HTTP/1.1" 405 69
+[2026-04-16 00:59:28,597] WARNING django.request: Method Not Allowed: /create-contact/
+[2026-04-16 00:59:28,598] WARNING django.server: "GET /create-contact/ HTTP/1.1" 405 69
+[2026-04-16 00:59:29,032] WARNING django.request: Method Not Allowed: /create-contact/
+[2026-04-16 00:59:29,033] WARNING django.server: "GET /create-contact/ HTTP/1.1" 405 69
+[2026-04-16 00:59:29,231] WARNING django.request: Method Not Allowed: /create-contact/
+[2026-04-16 00:59:29,232] WARNING django.server: "GET /create-contact/ HTTP/1.1" 405 69
+[2026-04-16 00:59:29,395] WARNING django.request: Method Not Allowed: /create-contact/
+[2026-04-16 00:59:29,396] WARNING django.server: "GET /create-contact/ HTTP/1.1" 405 69
+[2026-04-16 00:59:29,582] WARNING django.request: Method Not Allowed: /create-contact/
+[2026-04-16 00:59:29,582] WARNING django.server: "GET /create-contact/ HTTP/1.1" 405 69
+[2026-04-16 00:59:29,764] WARNING django.request: Method Not Allowed: /create-contact/
+[2026-04-16 00:59:29,765] WARNING django.server: "GET /create-contact/ HTTP/1.1" 405 69
+[2026-04-16 01:06:45,004] INFO app: Test API called
+[2026-04-16 01:06:45,008] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:03,910] INFO app: Test API called
+[2026-04-16 01:08:03,914] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:04,805] INFO app: Test API called
+[2026-04-16 01:08:04,805] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:05,718] INFO app: Test API called
+[2026-04-16 01:08:05,718] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:06,535] INFO app: Test API called
+[2026-04-16 01:08:06,536] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:07,778] INFO app: Test API called
+[2026-04-16 01:08:07,779] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:08,528] INFO app: Test API called
+[2026-04-16 01:08:08,528] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:09,289] INFO app: Test API called
+[2026-04-16 01:08:09,290] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:09,886] INFO app: Test API called
+[2026-04-16 01:08:09,886] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:10,484] INFO app: Test API called
+[2026-04-16 01:08:10,485] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:11,295] INFO app: Test API called
+[2026-04-16 01:08:11,296] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:12,119] INFO app: Test API called
+[2026-04-16 01:08:12,120] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:12,617] INFO app: Test API called
+[2026-04-16 01:08:12,618] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:15,847] INFO app: Test API called
+[2026-04-16 01:08:15,848] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:16,363] INFO app: Test API called
+[2026-04-16 01:08:16,364] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:16,874] INFO app: Test API called
+[2026-04-16 01:08:16,875] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:17,367] INFO app: Test API called
+[2026-04-16 01:08:17,368] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:17,852] INFO app: Test API called
+[2026-04-16 01:08:17,853] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:18,365] INFO app: Test API called
+[2026-04-16 01:08:18,366] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:18,890] INFO app: Test API called
+[2026-04-16 01:08:18,891] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:19,291] INFO app: Test API called
+[2026-04-16 01:08:19,292] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:19,790] INFO app: Test API called
+[2026-04-16 01:08:19,791] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:20,355] INFO app: Test API called
+[2026-04-16 01:08:20,356] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:20,796] INFO app: Test API called
+[2026-04-16 01:08:20,796] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:23,180] INFO app: Test API called
+[2026-04-16 01:08:23,181] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:23,617] INFO app: Test API called
+[2026-04-16 01:08:23,618] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:24,527] INFO app: Test API called
+[2026-04-16 01:08:24,527] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:25,527] INFO app: Test API called
+[2026-04-16 01:08:25,528] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:27,646] INFO app: Test API called
+[2026-04-16 01:08:27,648] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:28,230] INFO app: Test API called
+[2026-04-16 01:08:28,231] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:28,756] INFO app: Test API called
+[2026-04-16 01:08:28,757] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:29,281] INFO app: Test API called
+[2026-04-16 01:08:29,282] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:29,673] INFO app: Test API called
+[2026-04-16 01:08:29,674] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:30,091] INFO app: Test API called
+[2026-04-16 01:08:30,092] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:50,722] INFO app: Test API called
+[2026-04-16 01:08:50,723] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:51,128] INFO app: Test API called
+[2026-04-16 01:08:51,128] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:51,812] INFO app: Test API called
+[2026-04-16 01:08:51,812] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:52,903] INFO app: Test API called
+[2026-04-16 01:08:52,904] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:53,928] INFO app: Test API called
+[2026-04-16 01:08:53,929] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:54,511] INFO app: Test API called
+[2026-04-16 01:08:54,513] INFO django.server: - Broken pipe from ('127.0.0.1', 54050)
+[2026-04-16 01:08:54,949] INFO app: Test API called
+[2026-04-16 01:08:54,950] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:55,442] INFO app: Test API called
+[2026-04-16 01:08:55,442] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:58,181] INFO app: Test API called
+[2026-04-16 01:08:58,182] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:59,243] INFO app: Test API called
+[2026-04-16 01:08:59,244] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:08:59,769] INFO app: Test API called
+[2026-04-16 01:08:59,770] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:00,828] INFO app: Test API called
+[2026-04-16 01:09:00,829] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:01,360] INFO app: Test API called
+[2026-04-16 01:09:01,361] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:02,635] INFO app: Test API called
+[2026-04-16 01:09:02,636] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:03,652] INFO app: Test API called
+[2026-04-16 01:09:03,653] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:04,179] INFO app: Test API called
+[2026-04-16 01:09:04,180] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:05,197] INFO app: Test API called
+[2026-04-16 01:09:05,198] INFO django.server: - Broken pipe from ('127.0.0.1', 54075)
+[2026-04-16 01:09:06,604] INFO app: Test API called
+[2026-04-16 01:09:06,605] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:07,075] INFO app: Test API called
+[2026-04-16 01:09:07,076] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:07,658] INFO app: Test API called
+[2026-04-16 01:09:07,659] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:09,498] INFO app: Test API called
+[2026-04-16 01:09:09,499] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:10,760] INFO app: Test API called
+[2026-04-16 01:09:10,761] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:11,298] INFO app: Test API called
+[2026-04-16 01:09:11,299] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:11,974] INFO app: Test API called
+[2026-04-16 01:09:11,974] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:14,676] INFO app: Test API called
+[2026-04-16 01:09:14,677] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:15,024] INFO app: Test API called
+[2026-04-16 01:09:15,025] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:15,581] INFO app: Test API called
+[2026-04-16 01:09:15,582] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:16,258] INFO app: Test API called
+[2026-04-16 01:09:16,259] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:17,119] INFO app: Test API called
+[2026-04-16 01:09:17,120] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:18,801] INFO app: Test API called
+[2026-04-16 01:09:18,802] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:19,230] INFO app: Test API called
+[2026-04-16 01:09:19,230] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:19,597] INFO app: Test API called
+[2026-04-16 01:09:19,598] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:19,951] INFO app: Test API called
+[2026-04-16 01:09:19,952] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:20,276] INFO app: Test API called
+[2026-04-16 01:09:20,277] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:20,586] INFO app: Test API called
+[2026-04-16 01:09:20,586] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:22,119] INFO app: Test API called
+[2026-04-16 01:09:22,120] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:22,854] INFO app: Test API called
+[2026-04-16 01:09:22,855] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:23,425] INFO app: Test API called
+[2026-04-16 01:09:23,426] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:24,608] INFO app: Test API called
+[2026-04-16 01:09:24,609] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:25,366] INFO app: Test API called
+[2026-04-16 01:09:25,367] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:26,010] INFO app: Test API called
+[2026-04-16 01:09:26,011] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:27,020] INFO app: Test API called
+[2026-04-16 01:09:27,021] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:27,330] INFO app: Test API called
+[2026-04-16 01:09:27,331] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:27,970] INFO app: Test API called
+[2026-04-16 01:09:27,971] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:28,698] INFO app: Test API called
+[2026-04-16 01:09:28,699] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:29,060] INFO app: Test API called
+[2026-04-16 01:09:29,061] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:29,652] INFO app: Test API called
+[2026-04-16 01:09:29,653] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:30,318] INFO app: Test API called
+[2026-04-16 01:09:30,319] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:32,069] INFO app: Test API called
+[2026-04-16 01:09:32,070] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:32,614] INFO app: Test API called
+[2026-04-16 01:09:32,615] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:33,295] INFO app: Test API called
+[2026-04-16 01:09:33,296] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:33,870] INFO app: Test API called
+[2026-04-16 01:09:33,870] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:34,228] INFO app: Test API called
+[2026-04-16 01:09:34,229] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:34,564] INFO app: Test API called
+[2026-04-16 01:09:34,565] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:35,215] INFO app: Test API called
+[2026-04-16 01:09:35,216] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:35,811] INFO app: Test API called
+[2026-04-16 01:09:35,812] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:38,502] INFO app: Test API called
+[2026-04-16 01:09:38,503] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:39,447] INFO app: Test API called
+[2026-04-16 01:09:39,448] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:39,998] INFO app: Test API called
+[2026-04-16 01:09:39,999] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:40,481] INFO app: Test API called
+[2026-04-16 01:09:40,481] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:40,962] INFO app: Test API called
+[2026-04-16 01:09:40,962] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:41,426] INFO app: Test API called
+[2026-04-16 01:09:41,427] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:41,783] INFO app: Test API called
+[2026-04-16 01:09:41,784] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:42,194] INFO app: Test API called
+[2026-04-16 01:09:42,195] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:42,645] INFO app: Test API called
+[2026-04-16 01:09:42,645] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:43,025] INFO app: Test API called
+[2026-04-16 01:09:43,026] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:43,437] INFO app: Test API called
+[2026-04-16 01:09:43,438] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:43,785] INFO app: Test API called
+[2026-04-16 01:09:43,786] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:44,217] INFO app: Test API called
+[2026-04-16 01:09:44,218] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:44,595] INFO app: Test API called
+[2026-04-16 01:09:44,597] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:44,986] INFO app: Test API called
+[2026-04-16 01:09:44,987] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:45,650] INFO app: Test API called
+[2026-04-16 01:09:45,651] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:46,102] INFO app: Test API called
+[2026-04-16 01:09:46,103] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:46,446] INFO app: Test API called
+[2026-04-16 01:09:46,447] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:46,816] INFO app: Test API called
+[2026-04-16 01:09:46,817] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:47,163] INFO app: Test API called
+[2026-04-16 01:09:47,164] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:47,580] INFO app: Test API called
+[2026-04-16 01:09:47,581] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:47,939] INFO app: Test API called
+[2026-04-16 01:09:47,941] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:48,313] INFO app: Test API called
+[2026-04-16 01:09:48,314] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:48,706] INFO app: Test API called
+[2026-04-16 01:09:48,707] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:49,053] INFO app: Test API called
+[2026-04-16 01:09:49,053] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:49,895] INFO app: Test API called
+[2026-04-16 01:09:49,896] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:50,542] INFO app: Test API called
+[2026-04-16 01:09:50,543] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:51,274] INFO app: Test API called
+[2026-04-16 01:09:51,275] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:51,692] INFO app: Test API called
+[2026-04-16 01:09:51,693] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:52,028] INFO app: Test API called
+[2026-04-16 01:09:52,028] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:52,366] INFO app: Test API called
+[2026-04-16 01:09:52,367] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:52,690] INFO app: Test API called
+[2026-04-16 01:09:52,691] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:53,020] INFO app: Test API called
+[2026-04-16 01:09:53,021] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:53,342] INFO app: Test API called
+[2026-04-16 01:09:53,343] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:53,726] INFO app: Test API called
+[2026-04-16 01:09:53,727] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:09:55,304] INFO app: Test API called
+[2026-04-16 01:09:55,304] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:10:05,917] INFO app: Test API called
+[2026-04-16 01:10:05,919] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:10:08,285] INFO app: Test API called
+[2026-04-16 01:10:08,286] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:10:09,629] INFO app: Test API called
+[2026-04-16 01:10:09,630] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:10:10,252] INFO app: Test API called
+[2026-04-16 01:10:10,253] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:10:34,144] INFO app: Test API called
+[2026-04-16 01:10:34,145] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:10:34,578] INFO app: Test API called
+[2026-04-16 01:10:34,579] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:10:35,075] INFO app: Test API called
+[2026-04-16 01:10:35,076] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:10:44,440] INFO app: Test API called
+[2026-04-16 01:10:44,441] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:10:48,144] INFO app: Test API called
+[2026-04-16 01:10:48,145] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:10:49,284] INFO app: Test API called
+[2026-04-16 01:10:49,285] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:10:55,410] INFO app: Test API called
+[2026-04-16 01:10:55,411] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:04,142] INFO app: Test API called
+[2026-04-16 01:11:04,143] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:09,767] INFO app: Test API called
+[2026-04-16 01:11:09,768] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:10,289] INFO app: Test API called
+[2026-04-16 01:11:10,290] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:12,283] INFO app: Test API called
+[2026-04-16 01:11:12,284] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:12,808] INFO app: Test API called
+[2026-04-16 01:11:12,809] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:13,399] INFO app: Test API called
+[2026-04-16 01:11:13,400] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:14,106] INFO app: Test API called
+[2026-04-16 01:11:14,107] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:14,415] INFO app: Test API called
+[2026-04-16 01:11:14,416] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:14,835] INFO app: Test API called
+[2026-04-16 01:11:14,835] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:15,200] INFO app: Test API called
+[2026-04-16 01:11:15,201] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:15,586] INFO app: Test API called
+[2026-04-16 01:11:15,587] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:16,048] INFO app: Test API called
+[2026-04-16 01:11:16,049] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:17,105] INFO app: Test API called
+[2026-04-16 01:11:17,106] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:17,487] INFO app: Test API called
+[2026-04-16 01:11:17,488] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:17,853] INFO app: Test API called
+[2026-04-16 01:11:17,853] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:18,254] INFO app: Test API called
+[2026-04-16 01:11:18,254] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:18,600] INFO app: Test API called
+[2026-04-16 01:11:18,600] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:19,026] INFO app: Test API called
+[2026-04-16 01:11:19,026] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:19,501] INFO app: Test API called
+[2026-04-16 01:11:19,502] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:20,199] INFO app: Test API called
+[2026-04-16 01:11:20,200] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:20,636] INFO app: Test API called
+[2026-04-16 01:11:20,636] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:22,513] INFO app: Test API called
+[2026-04-16 01:11:22,514] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:23,289] INFO app: Test API called
+[2026-04-16 01:11:23,290] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:23,899] INFO app: Test API called
+[2026-04-16 01:11:23,900] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:24,506] INFO app: Test API called
+[2026-04-16 01:11:24,507] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:25,123] INFO app: Test API called
+[2026-04-16 01:11:25,124] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:25,797] INFO app: Test API called
+[2026-04-16 01:11:25,798] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:26,830] INFO app: Test API called
+[2026-04-16 01:11:26,831] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:27,150] INFO app: Test API called
+[2026-04-16 01:11:27,151] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:27,856] INFO app: Test API called
+[2026-04-16 01:11:27,857] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:28,602] INFO app: Test API called
+[2026-04-16 01:11:28,603] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:28,946] INFO app: Test API called
+[2026-04-16 01:11:28,947] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:29,247] INFO app: Test API called
+[2026-04-16 01:11:29,248] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:29,618] INFO app: Test API called
+[2026-04-16 01:11:29,618] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:30,018] INFO app: Test API called
+[2026-04-16 01:11:30,019] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:30,354] INFO app: Test API called
+[2026-04-16 01:11:30,355] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:30,754] INFO app: Test API called
+[2026-04-16 01:11:30,755] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:31,125] INFO app: Test API called
+[2026-04-16 01:11:31,127] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:31,469] INFO app: Test API called
+[2026-04-16 01:11:31,469] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:31,876] INFO app: Test API called
+[2026-04-16 01:11:31,877] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:32,223] INFO app: Test API called
+[2026-04-16 01:11:32,224] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:32,583] INFO app: Test API called
+[2026-04-16 01:11:32,584] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:32,953] INFO app: Test API called
+[2026-04-16 01:11:32,954] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:33,320] INFO app: Test API called
+[2026-04-16 01:11:33,320] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:33,706] INFO app: Test API called
+[2026-04-16 01:11:33,707] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:34,035] INFO app: Test API called
+[2026-04-16 01:11:34,036] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:35,439] INFO app: Test API called
+[2026-04-16 01:11:35,440] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:35,863] INFO app: Test API called
+[2026-04-16 01:11:35,863] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:36,176] INFO app: Test API called
+[2026-04-16 01:11:36,177] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:36,648] INFO app: Test API called
+[2026-04-16 01:11:36,651] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:37,402] INFO app: Test API called
+[2026-04-16 01:11:37,403] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:37,699] INFO app: Test API called
+[2026-04-16 01:11:37,701] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:38,122] INFO app: Test API called
+[2026-04-16 01:11:38,123] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:38,435] INFO app: Test API called
+[2026-04-16 01:11:38,435] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:38,784] INFO app: Test API called
+[2026-04-16 01:11:38,784] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:39,139] INFO app: Test API called
+[2026-04-16 01:11:39,140] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:39,651] INFO app: Test API called
+[2026-04-16 01:11:39,652] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:39,970] INFO app: Test API called
+[2026-04-16 01:11:39,970] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:40,350] INFO app: Test API called
+[2026-04-16 01:11:40,351] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:40,723] INFO app: Test API called
+[2026-04-16 01:11:40,724] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:41,051] INFO app: Test API called
+[2026-04-16 01:11:41,051] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:41,399] INFO app: Test API called
+[2026-04-16 01:11:41,400] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:41,731] INFO app: Test API called
+[2026-04-16 01:11:41,732] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:42,051] INFO app: Test API called
+[2026-04-16 01:11:42,052] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:42,390] INFO app: Test API called
+[2026-04-16 01:11:42,391] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:42,767] INFO app: Test API called
+[2026-04-16 01:11:42,768] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:43,102] INFO app: Test API called
+[2026-04-16 01:11:43,103] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:43,545] INFO app: Test API called
+[2026-04-16 01:11:43,546] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:43,960] INFO app: Test API called
+[2026-04-16 01:11:43,961] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:44,317] INFO app: Test API called
+[2026-04-16 01:11:44,318] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:44,685] INFO app: Test API called
+[2026-04-16 01:11:44,685] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:45,015] INFO app: Test API called
+[2026-04-16 01:11:45,016] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:45,384] INFO app: Test API called
+[2026-04-16 01:11:45,385] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:45,690] INFO app: Test API called
+[2026-04-16 01:11:45,691] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:46,990] INFO app: Test API called
+[2026-04-16 01:11:46,991] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:47,339] INFO app: Test API called
+[2026-04-16 01:11:47,340] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:47,650] INFO app: Test API called
+[2026-04-16 01:11:47,651] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:48,037] INFO app: Test API called
+[2026-04-16 01:11:48,038] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:48,698] INFO app: Test API called
+[2026-04-16 01:11:48,699] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:49,036] INFO app: Test API called
+[2026-04-16 01:11:49,037] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:49,453] INFO app: Test API called
+[2026-04-16 01:11:49,454] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:50,059] INFO app: Test API called
+[2026-04-16 01:11:50,060] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:51,040] INFO app: Test API called
+[2026-04-16 01:11:51,041] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:51,374] INFO app: Test API called
+[2026-04-16 01:11:51,375] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:52,396] INFO app: Test API called
+[2026-04-16 01:11:52,397] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:53,285] INFO app: Test API called
+[2026-04-16 01:11:53,286] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:53,807] INFO app: Test API called
+[2026-04-16 01:11:53,808] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:56,061] INFO app: Test API called
+[2026-04-16 01:11:56,062] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:56,465] INFO app: Test API called
+[2026-04-16 01:11:56,467] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:56,911] INFO app: Test API called
+[2026-04-16 01:11:56,912] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:57,332] INFO app: Test API called
+[2026-04-16 01:11:57,333] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:58,121] INFO app: Test API called
+[2026-04-16 01:11:58,122] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:58,446] INFO app: Test API called
+[2026-04-16 01:11:58,447] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:58,834] INFO app: Test API called
+[2026-04-16 01:11:58,835] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:59,245] INFO app: Test API called
+[2026-04-16 01:11:59,245] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:11:59,702] INFO app: Test API called
+[2026-04-16 01:11:59,703] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:00,051] INFO app: Test API called
+[2026-04-16 01:12:00,052] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:00,471] INFO app: Test API called
+[2026-04-16 01:12:00,472] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:00,815] INFO app: Test API called
+[2026-04-16 01:12:00,816] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:01,203] INFO app: Test API called
+[2026-04-16 01:12:01,204] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:01,549] INFO app: Test API called
+[2026-04-16 01:12:01,550] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:01,953] INFO app: Test API called
+[2026-04-16 01:12:01,954] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:02,300] INFO app: Test API called
+[2026-04-16 01:12:02,301] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:02,711] INFO app: Test API called
+[2026-04-16 01:12:02,712] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:03,051] INFO app: Test API called
+[2026-04-16 01:12:03,051] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:03,415] INFO app: Test API called
+[2026-04-16 01:12:03,416] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:03,823] INFO app: Test API called
+[2026-04-16 01:12:03,824] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:04,205] INFO app: Test API called
+[2026-04-16 01:12:04,206] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:04,551] INFO app: Test API called
+[2026-04-16 01:12:04,552] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:04,955] INFO app: Test API called
+[2026-04-16 01:12:04,956] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:05,297] INFO app: Test API called
+[2026-04-16 01:12:05,298] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:05,688] INFO app: Test API called
+[2026-04-16 01:12:05,689] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:06,024] INFO app: Test API called
+[2026-04-16 01:12:06,024] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:06,392] INFO app: Test API called
+[2026-04-16 01:12:06,393] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:06,733] INFO app: Test API called
+[2026-04-16 01:12:06,734] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:07,133] INFO app: Test API called
+[2026-04-16 01:12:07,134] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:07,494] INFO app: Test API called
+[2026-04-16 01:12:07,495] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:07,933] INFO app: Test API called
+[2026-04-16 01:12:07,934] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:08,233] INFO app: Test API called
+[2026-04-16 01:12:08,234] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:08,598] INFO app: Test API called
+[2026-04-16 01:12:08,599] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:08,908] INFO app: Test API called
+[2026-04-16 01:12:08,909] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:09,282] INFO app: Test API called
+[2026-04-16 01:12:09,283] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:09,618] INFO app: Test API called
+[2026-04-16 01:12:09,619] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:10,045] INFO app: Test API called
+[2026-04-16 01:12:10,046] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:10,378] INFO app: Test API called
+[2026-04-16 01:12:10,379] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:10,718] INFO app: Test API called
+[2026-04-16 01:12:10,719] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:11,052] INFO app: Test API called
+[2026-04-16 01:12:11,053] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:11,400] INFO app: Test API called
+[2026-04-16 01:12:11,401] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:11,749] INFO app: Test API called
+[2026-04-16 01:12:11,750] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:12,144] INFO app: Test API called
+[2026-04-16 01:12:12,144] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:12,465] INFO app: Test API called
+[2026-04-16 01:12:12,466] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:12,836] INFO app: Test API called
+[2026-04-16 01:12:12,837] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:13,483] INFO app: Test API called
+[2026-04-16 01:12:13,483] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:13,845] INFO app: Test API called
+[2026-04-16 01:12:13,845] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:14,175] INFO app: Test API called
+[2026-04-16 01:12:14,175] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:14,494] INFO app: Test API called
+[2026-04-16 01:12:14,495] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:15,116] INFO app: Test API called
+[2026-04-16 01:12:15,117] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:16,749] INFO app: Test API called
+[2026-04-16 01:12:16,750] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:17,114] INFO app: Test API called
+[2026-04-16 01:12:17,115] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:17,447] INFO app: Test API called
+[2026-04-16 01:12:17,448] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:17,782] INFO app: Test API called
+[2026-04-16 01:12:17,783] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:18,228] INFO app: Test API called
+[2026-04-16 01:12:18,228] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:18,550] INFO app: Test API called
+[2026-04-16 01:12:18,550] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:18,953] INFO app: Test API called
+[2026-04-16 01:12:18,954] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:19,283] INFO app: Test API called
+[2026-04-16 01:12:19,284] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:19,642] INFO app: Test API called
+[2026-04-16 01:12:19,643] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:20,002] INFO app: Test API called
+[2026-04-16 01:12:20,003] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:20,385] INFO app: Test API called
+[2026-04-16 01:12:20,386] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:21,029] INFO app: Test API called
+[2026-04-16 01:12:21,030] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:22,046] INFO app: Test API called
+[2026-04-16 01:12:22,046] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:22,452] INFO app: Test API called
+[2026-04-16 01:12:22,452] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:22,810] INFO app: Test API called
+[2026-04-16 01:12:22,811] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:23,141] INFO app: Test API called
+[2026-04-16 01:12:23,142] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:23,512] INFO app: Test API called
+[2026-04-16 01:12:23,512] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:23,876] INFO app: Test API called
+[2026-04-16 01:12:23,877] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:24,256] INFO app: Test API called
+[2026-04-16 01:12:24,256] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:24,602] INFO app: Test API called
+[2026-04-16 01:12:24,603] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:24,970] INFO app: Test API called
+[2026-04-16 01:12:24,971] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:25,328] INFO app: Test API called
+[2026-04-16 01:12:25,329] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:25,686] INFO app: Test API called
+[2026-04-16 01:12:25,687] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:26,034] INFO app: Test API called
+[2026-04-16 01:12:26,035] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:26,430] INFO app: Test API called
+[2026-04-16 01:12:26,431] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:26,786] INFO app: Test API called
+[2026-04-16 01:12:26,789] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:27,176] INFO app: Test API called
+[2026-04-16 01:12:27,177] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:27,686] INFO app: Test API called
+[2026-04-16 01:12:27,687] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:28,068] INFO app: Test API called
+[2026-04-16 01:12:28,069] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:28,708] INFO app: Test API called
+[2026-04-16 01:12:28,709] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:29,153] INFO app: Test API called
+[2026-04-16 01:12:29,154] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:29,482] INFO app: Test API called
+[2026-04-16 01:12:29,483] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:29,899] INFO app: Test API called
+[2026-04-16 01:12:29,899] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:30,253] INFO app: Test API called
+[2026-04-16 01:12:30,254] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:30,659] INFO app: Test API called
+[2026-04-16 01:12:30,660] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:31,040] INFO app: Test API called
+[2026-04-16 01:12:31,041] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:31,428] INFO app: Test API called
+[2026-04-16 01:12:31,429] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:31,820] INFO app: Test API called
+[2026-04-16 01:12:31,821] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:33,663] INFO app: Test API called
+[2026-04-16 01:12:33,665] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:34,019] INFO app: Test API called
+[2026-04-16 01:12:34,019] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:34,337] INFO app: Test API called
+[2026-04-16 01:12:34,338] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:34,719] INFO app: Test API called
+[2026-04-16 01:12:34,720] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:35,071] INFO app: Test API called
+[2026-04-16 01:12:35,072] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:35,416] INFO app: Test API called
+[2026-04-16 01:12:35,417] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:35,847] INFO app: Test API called
+[2026-04-16 01:12:35,848] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:36,580] INFO app: Test API called
+[2026-04-16 01:12:36,581] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:37,039] INFO app: Test API called
+[2026-04-16 01:12:37,040] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:37,499] INFO app: Test API called
+[2026-04-16 01:12:37,499] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:38,024] INFO app: Test API called
+[2026-04-16 01:12:38,024] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:38,400] INFO app: Test API called
+[2026-04-16 01:12:38,401] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:38,901] INFO app: Test API called
+[2026-04-16 01:12:38,901] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:39,308] INFO app: Test API called
+[2026-04-16 01:12:39,309] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:39,727] INFO app: Test API called
+[2026-04-16 01:12:39,728] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:40,071] INFO app: Test API called
+[2026-04-16 01:12:40,072] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:40,429] INFO app: Test API called
+[2026-04-16 01:12:40,430] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:40,787] INFO app: Test API called
+[2026-04-16 01:12:40,788] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:41,162] INFO app: Test API called
+[2026-04-16 01:12:41,163] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:41,525] INFO app: Test API called
+[2026-04-16 01:12:41,526] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:41,901] INFO app: Test API called
+[2026-04-16 01:12:41,902] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:42,228] INFO app: Test API called
+[2026-04-16 01:12:42,228] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:42,647] INFO app: Test API called
+[2026-04-16 01:12:42,648] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:42,970] INFO app: Test API called
+[2026-04-16 01:12:42,971] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:43,335] INFO app: Test API called
+[2026-04-16 01:12:43,336] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:43,648] INFO app: Test API called
+[2026-04-16 01:12:43,648] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:45,235] INFO app: Test API called
+[2026-04-16 01:12:45,235] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:46,385] INFO app: Test API called
+[2026-04-16 01:12:46,386] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:47,058] INFO app: Test API called
+[2026-04-16 01:12:47,059] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:47,769] INFO app: Test API called
+[2026-04-16 01:12:47,769] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:48,085] INFO app: Test API called
+[2026-04-16 01:12:48,086] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:48,410] INFO app: Test API called
+[2026-04-16 01:12:48,411] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:48,920] INFO app: Test API called
+[2026-04-16 01:12:48,921] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:49,315] INFO app: Test API called
+[2026-04-16 01:12:49,316] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:49,695] INFO app: Test API called
+[2026-04-16 01:12:49,695] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:50,129] INFO app: Test API called
+[2026-04-16 01:12:50,130] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:50,531] INFO app: Test API called
+[2026-04-16 01:12:50,532] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:50,869] INFO app: Test API called
+[2026-04-16 01:12:50,870] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:51,271] INFO app: Test API called
+[2026-04-16 01:12:51,272] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:51,603] INFO app: Test API called
+[2026-04-16 01:12:51,603] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:51,996] INFO app: Test API called
+[2026-04-16 01:12:51,997] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:52,654] INFO app: Test API called
+[2026-04-16 01:12:52,655] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:53,509] INFO app: Test API called
+[2026-04-16 01:12:53,509] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:53,511] INFO django.server: - Broken pipe from ('127.0.0.1', 54080)
+[2026-04-16 01:12:54,270] INFO app: Test API called
+[2026-04-16 01:12:54,271] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:54,614] INFO app: Test API called
+[2026-04-16 01:12:54,615] INFO django.server: - Broken pipe from ('127.0.0.1', 54159)
+[2026-04-16 01:12:55,188] INFO app: Test API called
+[2026-04-16 01:12:55,189] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:55,744] INFO app: Test API called
+[2026-04-16 01:12:55,744] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:56,846] INFO app: Test API called
+[2026-04-16 01:12:56,847] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:57,600] INFO app: Test API called
+[2026-04-16 01:12:57,601] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:58,938] INFO app: Test API called
+[2026-04-16 01:12:58,938] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:12:59,568] INFO app: Test API called
+[2026-04-16 01:12:59,569] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:13:00,154] INFO app: Test API called
+[2026-04-16 01:13:00,155] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:13:00,797] INFO app: Test API called
+[2026-04-16 01:13:00,797] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:13:01,333] INFO app: Test API called
+[2026-04-16 01:13:01,334] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:27:59,184] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-04-16 01:30:02,846] INFO app: Test API called
+[2026-04-16 01:30:02,860] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:30:10,763] INFO app: Test API called
+[2026-04-16 01:30:10,765] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:30:27,306] INFO app: Test API called
+[2026-04-16 01:30:27,308] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:30:28,193] INFO app: Test API called
+[2026-04-16 01:30:28,194] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:30:37,556] INFO app: Test API called
+[2026-04-16 01:30:37,557] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:30:50,483] INFO app: Test API called
+[2026-04-16 01:30:50,486] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:30:51,507] INFO app: Test API called
+[2026-04-16 01:30:51,508] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:30:52,068] INFO app: Test API called
+[2026-04-16 01:30:52,070] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:30:52,619] INFO app: Test API called
+[2026-04-16 01:30:52,619] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:30:55,508] INFO app: Test API called
+[2026-04-16 01:30:55,509] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:30:55,842] INFO app: Test API called
+[2026-04-16 01:30:55,843] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:30:56,870] INFO app: Test API called
+[2026-04-16 01:30:56,872] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:30:57,376] INFO app: Test API called
+[2026-04-16 01:30:57,377] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:20,216] INFO app: Test API called
+[2026-04-16 01:32:20,221] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:22,043] INFO app: Test API called
+[2026-04-16 01:32:22,044] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:23,123] INFO app: Test API called
+[2026-04-16 01:32:23,124] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:24,261] INFO app: Test API called
+[2026-04-16 01:32:24,262] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:24,755] INFO app: Test API called
+[2026-04-16 01:32:24,755] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:25,310] INFO app: Test API called
+[2026-04-16 01:32:25,311] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:25,852] INFO app: Test API called
+[2026-04-16 01:32:25,852] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:26,371] INFO app: Test API called
+[2026-04-16 01:32:26,372] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:26,944] INFO app: Test API called
+[2026-04-16 01:32:26,945] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:28,041] INFO app: Test API called
+[2026-04-16 01:32:28,042] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:28,513] INFO app: Test API called
+[2026-04-16 01:32:28,514] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:28,939] INFO app: Test API called
+[2026-04-16 01:32:28,939] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:30,854] INFO app: Test API called
+[2026-04-16 01:32:30,855] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:31,296] INFO app: Test API called
+[2026-04-16 01:32:31,297] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:31,975] INFO app: Test API called
+[2026-04-16 01:32:31,976] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:33,630] INFO app: Test API called
+[2026-04-16 01:32:33,631] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:34,330] INFO app: Test API called
+[2026-04-16 01:32:34,331] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:34,999] INFO app: Test API called
+[2026-04-16 01:32:35,000] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:35,656] INFO app: Test API called
+[2026-04-16 01:32:35,656] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:36,560] INFO app: Test API called
+[2026-04-16 01:32:36,561] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:36,932] INFO app: Test API called
+[2026-04-16 01:32:36,933] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:37,297] INFO app: Test API called
+[2026-04-16 01:32:37,298] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:37,683] INFO app: Test API called
+[2026-04-16 01:32:37,684] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:38,015] INFO app: Test API called
+[2026-04-16 01:32:38,016] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:38,417] INFO app: Test API called
+[2026-04-16 01:32:38,417] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:38,798] INFO app: Test API called
+[2026-04-16 01:32:38,799] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:39,229] INFO app: Test API called
+[2026-04-16 01:32:39,230] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:39,568] INFO app: Test API called
+[2026-04-16 01:32:39,569] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:39,965] INFO app: Test API called
+[2026-04-16 01:32:39,966] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:40,355] INFO app: Test API called
+[2026-04-16 01:32:40,356] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:40,783] INFO app: Test API called
+[2026-04-16 01:32:40,784] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:41,135] INFO app: Test API called
+[2026-04-16 01:32:41,136] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:41,534] INFO app: Test API called
+[2026-04-16 01:32:41,535] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:41,884] INFO app: Test API called
+[2026-04-16 01:32:41,885] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:42,265] INFO app: Test API called
+[2026-04-16 01:32:42,266] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:42,633] INFO app: Test API called
+[2026-04-16 01:32:42,634] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:42,988] INFO app: Test API called
+[2026-04-16 01:32:42,989] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:43,318] INFO app: Test API called
+[2026-04-16 01:32:43,319] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:43,787] INFO app: Test API called
+[2026-04-16 01:32:43,789] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:44,226] INFO app: Test API called
+[2026-04-16 01:32:44,227] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:44,614] INFO app: Test API called
+[2026-04-16 01:32:44,615] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:45,072] INFO app: Test API called
+[2026-04-16 01:32:45,072] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:45,502] INFO app: Test API called
+[2026-04-16 01:32:45,503] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:45,875] INFO app: Test API called
+[2026-04-16 01:32:45,875] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:46,265] INFO app: Test API called
+[2026-04-16 01:32:46,266] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:46,654] INFO app: Test API called
+[2026-04-16 01:32:46,655] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:47,011] INFO app: Test API called
+[2026-04-16 01:32:47,012] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:47,415] INFO app: Test API called
+[2026-04-16 01:32:47,416] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:47,819] INFO app: Test API called
+[2026-04-16 01:32:47,820] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:48,312] INFO app: Test API called
+[2026-04-16 01:32:48,313] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:48,696] INFO app: Test API called
+[2026-04-16 01:32:48,697] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:49,353] INFO app: Test API called
+[2026-04-16 01:32:49,353] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:49,838] INFO app: Test API called
+[2026-04-16 01:32:49,839] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:50,270] INFO app: Test API called
+[2026-04-16 01:32:50,271] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:50,728] INFO app: Test API called
+[2026-04-16 01:32:50,728] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:51,114] INFO app: Test API called
+[2026-04-16 01:32:51,115] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:51,500] INFO app: Test API called
+[2026-04-16 01:32:51,501] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:51,898] INFO app: Test API called
+[2026-04-16 01:32:51,899] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:52,339] INFO app: Test API called
+[2026-04-16 01:32:52,339] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:52,666] INFO app: Test API called
+[2026-04-16 01:32:52,667] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:53,099] INFO app: Test API called
+[2026-04-16 01:32:53,100] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:53,519] INFO app: Test API called
+[2026-04-16 01:32:53,520] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:53,864] INFO app: Test API called
+[2026-04-16 01:32:53,865] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:54,232] INFO app: Test API called
+[2026-04-16 01:32:54,232] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:54,596] INFO app: Test API called
+[2026-04-16 01:32:54,597] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:54,950] INFO app: Test API called
+[2026-04-16 01:32:54,951] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:55,390] INFO app: Test API called
+[2026-04-16 01:32:55,390] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:55,837] INFO app: Test API called
+[2026-04-16 01:32:55,838] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:56,170] INFO app: Test API called
+[2026-04-16 01:32:56,171] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:56,531] INFO app: Test API called
+[2026-04-16 01:32:56,531] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:56,878] INFO app: Test API called
+[2026-04-16 01:32:56,879] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:57,377] INFO app: Test API called
+[2026-04-16 01:32:57,378] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:57,891] INFO app: Test API called
+[2026-04-16 01:32:57,892] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:58,378] INFO app: Test API called
+[2026-04-16 01:32:58,379] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:58,895] INFO app: Test API called
+[2026-04-16 01:32:58,896] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:59,318] INFO app: Test API called
+[2026-04-16 01:32:59,319] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:32:59,836] INFO app: Test API called
+[2026-04-16 01:32:59,837] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:03,188] INFO app: Test API called
+[2026-04-16 01:33:03,189] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:04,865] INFO app: Test API called
+[2026-04-16 01:33:04,866] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:05,469] INFO app: Test API called
+[2026-04-16 01:33:05,470] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:06,983] INFO app: Test API called
+[2026-04-16 01:33:06,984] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:08,327] INFO app: Test API called
+[2026-04-16 01:33:08,327] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:08,895] INFO app: Test API called
+[2026-04-16 01:33:08,896] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:10,566] INFO app: Test API called
+[2026-04-16 01:33:10,567] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:11,152] INFO app: Test API called
+[2026-04-16 01:33:11,153] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:12,644] INFO app: Test API called
+[2026-04-16 01:33:12,645] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:13,050] INFO app: Test API called
+[2026-04-16 01:33:13,051] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:13,599] INFO app: Test API called
+[2026-04-16 01:33:13,599] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:14,088] INFO app: Test API called
+[2026-04-16 01:33:14,089] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:14,592] INFO app: Test API called
+[2026-04-16 01:33:14,593] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:16,149] INFO app: Test API called
+[2026-04-16 01:33:16,152] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:16,835] INFO app: Test API called
+[2026-04-16 01:33:16,836] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:17,320] INFO app: Test API called
+[2026-04-16 01:33:17,321] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:17,797] INFO app: Test API called
+[2026-04-16 01:33:17,798] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:18,216] INFO app: Test API called
+[2026-04-16 01:33:18,217] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:18,583] INFO app: Test API called
+[2026-04-16 01:33:18,584] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:19,002] INFO app: Test API called
+[2026-04-16 01:33:19,002] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:19,318] INFO app: Test API called
+[2026-04-16 01:33:19,319] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:20,051] INFO app: Test API called
+[2026-04-16 01:33:20,052] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:21,152] INFO app: Test API called
+[2026-04-16 01:33:21,153] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:22,534] INFO app: Test API called
+[2026-04-16 01:33:22,534] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:23,470] INFO app: Test API called
+[2026-04-16 01:33:23,471] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:24,101] INFO app: Test API called
+[2026-04-16 01:33:24,101] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:24,564] INFO app: Test API called
+[2026-04-16 01:33:24,565] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:25,134] INFO app: Test API called
+[2026-04-16 01:33:25,135] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:25,506] INFO app: Test API called
+[2026-04-16 01:33:25,506] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:26,071] INFO app: Test API called
+[2026-04-16 01:33:26,071] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:26,756] INFO app: Test API called
+[2026-04-16 01:33:26,756] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:27,275] INFO app: Test API called
+[2026-04-16 01:33:27,275] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:32,737] INFO app: Test API called
+[2026-04-16 01:33:32,739] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:33,315] INFO app: Test API called
+[2026-04-16 01:33:33,316] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:34,978] INFO app: Test API called
+[2026-04-16 01:33:34,979] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:35,439] INFO app: Test API called
+[2026-04-16 01:33:35,440] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:35,994] INFO app: Test API called
+[2026-04-16 01:33:35,995] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:36,474] INFO app: Test API called
+[2026-04-16 01:33:36,474] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:36,894] INFO app: Test API called
+[2026-04-16 01:33:36,895] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:37,302] INFO app: Test API called
+[2026-04-16 01:33:37,303] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:38,401] INFO app: Test API called
+[2026-04-16 01:33:38,402] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:38,791] INFO app: Test API called
+[2026-04-16 01:33:38,792] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:39,112] INFO app: Test API called
+[2026-04-16 01:33:39,112] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:39,518] INFO app: Test API called
+[2026-04-16 01:33:39,519] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:39,887] INFO app: Test API called
+[2026-04-16 01:33:39,888] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:40,255] INFO app: Test API called
+[2026-04-16 01:33:40,256] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:40,652] INFO app: Test API called
+[2026-04-16 01:33:40,653] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:41,091] INFO app: Test API called
+[2026-04-16 01:33:41,092] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:41,438] INFO app: Test API called
+[2026-04-16 01:33:41,439] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:41,845] INFO app: Test API called
+[2026-04-16 01:33:41,846] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:42,234] INFO app: Test API called
+[2026-04-16 01:33:42,234] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:42,581] INFO app: Test API called
+[2026-04-16 01:33:42,582] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:42,937] INFO app: Test API called
+[2026-04-16 01:33:42,938] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:43,405] INFO app: Test API called
+[2026-04-16 01:33:43,406] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:43,771] INFO app: Test API called
+[2026-04-16 01:33:43,772] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:44,138] INFO app: Test API called
+[2026-04-16 01:33:44,139] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:44,537] INFO app: Test API called
+[2026-04-16 01:33:44,538] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:44,896] INFO app: Test API called
+[2026-04-16 01:33:44,897] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:45,233] INFO app: Test API called
+[2026-04-16 01:33:45,233] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:45,622] INFO app: Test API called
+[2026-04-16 01:33:45,622] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:46,247] INFO app: Test API called
+[2026-04-16 01:33:46,247] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:47,406] INFO app: Test API called
+[2026-04-16 01:33:47,408] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:47,476] INFO django.server: - Broken pipe from ('127.0.0.1', 54900)
+[2026-04-16 01:33:47,978] INFO app: Test API called
+[2026-04-16 01:33:47,979] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:48,927] INFO app: Test API called
+[2026-04-16 01:33:48,928] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:49,508] INFO app: Test API called
+[2026-04-16 01:33:49,509] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:51,289] INFO app: Test API called
+[2026-04-16 01:33:51,292] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:51,911] INFO app: Test API called
+[2026-04-16 01:33:51,912] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:52,440] INFO app: Test API called
+[2026-04-16 01:33:52,441] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:53,634] INFO app: Test API called
+[2026-04-16 01:33:53,634] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:54,176] INFO app: Test API called
+[2026-04-16 01:33:54,177] INFO django.server: - Broken pipe from ('127.0.0.1', 54995)
+[2026-04-16 01:33:57,294] INFO app: Test API called
+[2026-04-16 01:33:57,295] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:57,813] INFO app: Test API called
+[2026-04-16 01:33:57,813] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:59,047] INFO app: Test API called
+[2026-04-16 01:33:59,048] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:33:59,596] INFO app: Test API called
+[2026-04-16 01:33:59,597] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:03,322] INFO app: Test API called
+[2026-04-16 01:34:03,323] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:03,697] INFO app: Test API called
+[2026-04-16 01:34:03,698] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:04,016] INFO app: Test API called
+[2026-04-16 01:34:04,016] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:04,478] INFO app: Test API called
+[2026-04-16 01:34:04,479] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:05,035] INFO app: Test API called
+[2026-04-16 01:34:05,036] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:05,401] INFO app: Test API called
+[2026-04-16 01:34:05,401] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:05,754] INFO app: Test API called
+[2026-04-16 01:34:05,755] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:06,137] INFO app: Test API called
+[2026-04-16 01:34:06,137] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:06,568] INFO app: Test API called
+[2026-04-16 01:34:06,568] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:06,949] INFO app: Test API called
+[2026-04-16 01:34:06,950] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:07,363] INFO app: Test API called
+[2026-04-16 01:34:07,364] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:07,696] INFO app: Test API called
+[2026-04-16 01:34:07,697] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:08,033] INFO app: Test API called
+[2026-04-16 01:34:08,034] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:08,402] INFO app: Test API called
+[2026-04-16 01:34:08,403] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:08,781] INFO app: Test API called
+[2026-04-16 01:34:08,782] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:09,191] INFO app: Test API called
+[2026-04-16 01:34:09,192] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:10,314] INFO app: Test API called
+[2026-04-16 01:34:10,315] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:10,912] INFO app: Test API called
+[2026-04-16 01:34:10,913] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:11,252] INFO app: Test API called
+[2026-04-16 01:34:11,253] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:12,175] INFO app: Test API called
+[2026-04-16 01:34:12,176] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:12,221] INFO django.server: - Broken pipe from ('127.0.0.1', 55011)
+[2026-04-16 01:34:12,760] INFO app: Test API called
+[2026-04-16 01:34:12,761] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:13,170] INFO app: Test API called
+[2026-04-16 01:34:13,170] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:13,514] INFO app: Test API called
+[2026-04-16 01:34:13,515] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:13,851] INFO app: Test API called
+[2026-04-16 01:34:13,852] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:14,195] INFO app: Test API called
+[2026-04-16 01:34:14,196] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:14,554] INFO app: Test API called
+[2026-04-16 01:34:14,555] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:14,896] INFO app: Test API called
+[2026-04-16 01:34:14,898] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:16,563] INFO app: Test API called
+[2026-04-16 01:34:16,564] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:16,919] INFO app: Test API called
+[2026-04-16 01:34:16,920] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:17,448] INFO app: Test API called
+[2026-04-16 01:34:17,449] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:18,909] INFO app: Test API called
+[2026-04-16 01:34:18,910] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:19,628] INFO app: Test API called
+[2026-04-16 01:34:19,629] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:20,263] INFO app: Test API called
+[2026-04-16 01:34:20,264] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:20,780] INFO app: Test API called
+[2026-04-16 01:34:20,781] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:21,586] INFO app: Test API called
+[2026-04-16 01:34:21,587] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:22,115] INFO app: Test API called
+[2026-04-16 01:34:22,115] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:22,536] INFO app: Test API called
+[2026-04-16 01:34:22,536] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:23,115] INFO app: Test API called
+[2026-04-16 01:34:23,116] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:23,528] INFO app: Test API called
+[2026-04-16 01:34:23,529] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:24,178] INFO app: Test API called
+[2026-04-16 01:34:24,179] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:24,594] INFO app: Test API called
+[2026-04-16 01:34:24,595] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:24,967] INFO app: Test API called
+[2026-04-16 01:34:24,967] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:25,480] INFO app: Test API called
+[2026-04-16 01:34:25,481] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:25,901] INFO app: Test API called
+[2026-04-16 01:34:25,902] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:26,302] INFO app: Test API called
+[2026-04-16 01:34:26,303] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:26,650] INFO app: Test API called
+[2026-04-16 01:34:26,651] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:27,120] INFO app: Test API called
+[2026-04-16 01:34:27,121] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:27,482] INFO app: Test API called
+[2026-04-16 01:34:27,483] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:27,870] INFO app: Test API called
+[2026-04-16 01:34:27,871] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:28,241] INFO app: Test API called
+[2026-04-16 01:34:28,242] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:28,669] INFO app: Test API called
+[2026-04-16 01:34:28,670] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:29,029] INFO app: Test API called
+[2026-04-16 01:34:29,030] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:29,388] INFO app: Test API called
+[2026-04-16 01:34:29,389] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:30,549] INFO app: Test API called
+[2026-04-16 01:34:30,550] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:30,885] INFO app: Test API called
+[2026-04-16 01:34:30,886] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:31,267] INFO app: Test API called
+[2026-04-16 01:34:31,268] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:31,735] INFO app: Test API called
+[2026-04-16 01:34:31,735] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:32,139] INFO app: Test API called
+[2026-04-16 01:34:32,139] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:32,501] INFO app: Test API called
+[2026-04-16 01:34:32,502] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:32,870] INFO app: Test API called
+[2026-04-16 01:34:32,871] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:33,221] INFO app: Test API called
+[2026-04-16 01:34:33,222] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:33,599] INFO app: Test API called
+[2026-04-16 01:34:33,601] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:33,945] INFO app: Test API called
+[2026-04-16 01:34:33,945] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:34,351] INFO app: Test API called
+[2026-04-16 01:34:34,352] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:34,716] INFO app: Test API called
+[2026-04-16 01:34:34,716] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:35,085] INFO app: Test API called
+[2026-04-16 01:34:35,086] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:35,785] INFO app: Test API called
+[2026-04-16 01:34:35,786] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:36,618] INFO app: Test API called
+[2026-04-16 01:34:36,619] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:37,186] INFO app: Test API called
+[2026-04-16 01:34:37,187] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:37,607] INFO app: Test API called
+[2026-04-16 01:34:37,607] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:39,121] INFO app: Test API called
+[2026-04-16 01:34:39,122] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:39,750] INFO app: Test API called
+[2026-04-16 01:34:39,751] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:40,426] INFO app: Test API called
+[2026-04-16 01:34:40,427] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:40,980] INFO app: Test API called
+[2026-04-16 01:34:40,981] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:41,547] INFO app: Test API called
+[2026-04-16 01:34:41,547] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:43,021] INFO app: Test API called
+[2026-04-16 01:34:43,022] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:43,566] INFO app: Test API called
+[2026-04-16 01:34:43,567] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:44,156] INFO app: Test API called
+[2026-04-16 01:34:44,157] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:45,104] INFO app: Test API called
+[2026-04-16 01:34:45,105] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:45,673] INFO app: Test API called
+[2026-04-16 01:34:45,673] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:47,365] INFO app: Test API called
+[2026-04-16 01:34:47,366] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:48,235] INFO app: Test API called
+[2026-04-16 01:34:48,236] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:48,557] INFO app: Test API called
+[2026-04-16 01:34:48,558] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:50,765] INFO app: Test API called
+[2026-04-16 01:34:50,766] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:51,145] INFO app: Test API called
+[2026-04-16 01:34:51,146] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:51,532] INFO app: Test API called
+[2026-04-16 01:34:51,533] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:51,933] INFO app: Test API called
+[2026-04-16 01:34:51,933] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:52,334] INFO app: Test API called
+[2026-04-16 01:34:52,335] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:52,732] INFO app: Test API called
+[2026-04-16 01:34:52,733] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:53,970] INFO app: Test API called
+[2026-04-16 01:34:53,972] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:54,347] INFO app: Test API called
+[2026-04-16 01:34:54,347] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:55,351] INFO app: Test API called
+[2026-04-16 01:34:55,352] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:56,751] INFO app: Test API called
+[2026-04-16 01:34:56,752] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:57,524] INFO app: Test API called
+[2026-04-16 01:34:57,525] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:57,955] INFO app: Test API called
+[2026-04-16 01:34:57,956] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:58,335] INFO app: Test API called
+[2026-04-16 01:34:58,336] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:58,799] INFO app: Test API called
+[2026-04-16 01:34:58,800] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:34:59,464] INFO app: Test API called
+[2026-04-16 01:34:59,464] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:00,107] INFO app: Test API called
+[2026-04-16 01:35:00,107] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:00,661] INFO app: Test API called
+[2026-04-16 01:35:00,661] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:01,379] INFO app: Test API called
+[2026-04-16 01:35:01,379] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:03,900] INFO app: Test API called
+[2026-04-16 01:35:03,902] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:04,455] INFO app: Test API called
+[2026-04-16 01:35:04,456] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:05,410] INFO app: Test API called
+[2026-04-16 01:35:05,410] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:05,819] INFO app: Test API called
+[2026-04-16 01:35:05,820] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:06,853] INFO app: Test API called
+[2026-04-16 01:35:06,854] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:07,599] INFO app: Test API called
+[2026-04-16 01:35:07,600] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:09,378] INFO app: Test API called
+[2026-04-16 01:35:09,379] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:09,949] INFO app: Test API called
+[2026-04-16 01:35:09,950] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:10,815] INFO app: Test API called
+[2026-04-16 01:35:10,815] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:11,475] INFO app: Test API called
+[2026-04-16 01:35:11,475] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:12,111] INFO app: Test API called
+[2026-04-16 01:35:12,112] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:12,577] INFO app: Test API called
+[2026-04-16 01:35:12,577] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:13,332] INFO app: Test API called
+[2026-04-16 01:35:13,333] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:13,740] INFO app: Test API called
+[2026-04-16 01:35:13,741] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:14,372] INFO app: Test API called
+[2026-04-16 01:35:14,373] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:14,807] INFO app: Test API called
+[2026-04-16 01:35:14,808] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:15,777] INFO app: Test API called
+[2026-04-16 01:35:15,777] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:16,202] INFO app: Test API called
+[2026-04-16 01:35:16,203] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:16,533] INFO app: Test API called
+[2026-04-16 01:35:16,533] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:16,936] INFO app: Test API called
+[2026-04-16 01:35:16,937] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:17,269] INFO app: Test API called
+[2026-04-16 01:35:17,270] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:17,815] INFO app: Test API called
+[2026-04-16 01:35:17,816] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:18,135] INFO app: Test API called
+[2026-04-16 01:35:18,136] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:18,779] INFO app: Test API called
+[2026-04-16 01:35:18,779] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:19,199] INFO app: Test API called
+[2026-04-16 01:35:19,200] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:19,732] INFO app: Test API called
+[2026-04-16 01:35:19,733] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:20,127] INFO app: Test API called
+[2026-04-16 01:35:20,128] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:20,511] INFO app: Test API called
+[2026-04-16 01:35:20,512] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:20,948] INFO app: Test API called
+[2026-04-16 01:35:20,949] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:21,303] INFO app: Test API called
+[2026-04-16 01:35:21,304] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:21,947] INFO app: Test API called
+[2026-04-16 01:35:21,947] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:23,744] INFO app: Test API called
+[2026-04-16 01:35:23,745] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:23,747] INFO django.server: - Broken pipe from ('127.0.0.1', 55029)
+[2026-04-16 01:35:24,338] INFO app: Test API called
+[2026-04-16 01:35:24,339] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:24,714] INFO app: Test API called
+[2026-04-16 01:35:24,715] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:25,428] INFO app: Test API called
+[2026-04-16 01:35:25,429] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:26,719] INFO app: Test API called
+[2026-04-16 01:35:26,720] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:27,768] INFO app: Test API called
+[2026-04-16 01:35:27,769] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:28,511] INFO app: Test API called
+[2026-04-16 01:35:28,512] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:29,263] INFO app: Test API called
+[2026-04-16 01:35:29,263] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:29,858] INFO app: Test API called
+[2026-04-16 01:35:29,859] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:30,540] INFO app: Test API called
+[2026-04-16 01:35:30,541] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:31,146] INFO app: Test API called
+[2026-04-16 01:35:31,146] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:31,703] INFO app: Test API called
+[2026-04-16 01:35:31,704] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:32,315] INFO app: Test API called
+[2026-04-16 01:35:32,316] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:33,000] INFO app: Test API called
+[2026-04-16 01:35:33,001] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:33,794] INFO app: Test API called
+[2026-04-16 01:35:33,795] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:35,030] INFO app: Test API called
+[2026-04-16 01:35:35,031] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:36,157] INFO app: Test API called
+[2026-04-16 01:35:36,157] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:37,080] INFO app: Test API called
+[2026-04-16 01:35:37,081] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:38,276] INFO app: Test API called
+[2026-04-16 01:35:38,277] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:39,343] INFO app: Test API called
+[2026-04-16 01:35:39,344] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:40,419] INFO app: Test API called
+[2026-04-16 01:35:40,420] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:41,370] INFO app: Test API called
+[2026-04-16 01:35:41,371] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:42,259] INFO app: Test API called
+[2026-04-16 01:35:42,260] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:43,552] INFO app: Test API called
+[2026-04-16 01:35:43,553] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:44,750] INFO app: Test API called
+[2026-04-16 01:35:44,751] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:45,489] INFO app: Test API called
+[2026-04-16 01:35:45,490] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:46,694] INFO app: Test API called
+[2026-04-16 01:35:46,695] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:47,248] INFO app: Test API called
+[2026-04-16 01:35:47,249] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:47,920] INFO app: Test API called
+[2026-04-16 01:35:47,921] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:48,337] INFO app: Test API called
+[2026-04-16 01:35:48,338] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:48,884] INFO app: Test API called
+[2026-04-16 01:35:48,885] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:49,228] INFO app: Test API called
+[2026-04-16 01:35:49,229] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:49,619] INFO app: Test API called
+[2026-04-16 01:35:49,620] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:50,028] INFO app: Test API called
+[2026-04-16 01:35:50,029] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:50,422] INFO app: Test API called
+[2026-04-16 01:35:50,423] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:50,953] INFO app: Test API called
+[2026-04-16 01:35:50,954] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:51,371] INFO app: Test API called
+[2026-04-16 01:35:51,372] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:51,752] INFO app: Test API called
+[2026-04-16 01:35:51,753] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:52,389] INFO app: Test API called
+[2026-04-16 01:35:52,390] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:52,720] INFO app: Test API called
+[2026-04-16 01:35:52,721] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:53,419] INFO app: Test API called
+[2026-04-16 01:35:53,420] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:53,968] INFO app: Test API called
+[2026-04-16 01:35:53,968] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:54,420] INFO app: Test API called
+[2026-04-16 01:35:54,421] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:54,779] INFO app: Test API called
+[2026-04-16 01:35:54,780] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:55,821] INFO app: Test API called
+[2026-04-16 01:35:55,821] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:56,172] INFO app: Test API called
+[2026-04-16 01:35:56,173] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:56,526] INFO app: Test API called
+[2026-04-16 01:35:56,527] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:56,900] INFO app: Test API called
+[2026-04-16 01:35:56,901] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:57,329] INFO app: Test API called
+[2026-04-16 01:35:57,330] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:57,918] INFO app: Test API called
+[2026-04-16 01:35:57,919] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:58,451] INFO app: Test API called
+[2026-04-16 01:35:58,452] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:58,886] INFO app: Test API called
+[2026-04-16 01:35:58,887] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:59,226] INFO app: Test API called
+[2026-04-16 01:35:59,227] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:35:59,702] INFO app: Test API called
+[2026-04-16 01:35:59,703] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:00,149] INFO app: Test API called
+[2026-04-16 01:36:00,150] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:00,614] INFO app: Test API called
+[2026-04-16 01:36:00,614] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:01,186] INFO app: Test API called
+[2026-04-16 01:36:01,187] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:01,848] INFO app: Test API called
+[2026-04-16 01:36:01,849] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:02,426] INFO app: Test API called
+[2026-04-16 01:36:02,427] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:02,907] INFO app: Test API called
+[2026-04-16 01:36:02,907] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:03,529] INFO app: Test API called
+[2026-04-16 01:36:03,530] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:04,280] INFO app: Test API called
+[2026-04-16 01:36:04,282] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:05,593] INFO app: Test API called
+[2026-04-16 01:36:05,595] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:08,235] INFO app: Test API called
+[2026-04-16 01:36:08,236] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:08,994] INFO app: Test API called
+[2026-04-16 01:36:08,994] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:10,510] INFO app: Test API called
+[2026-04-16 01:36:10,511] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:10,917] INFO app: Test API called
+[2026-04-16 01:36:10,918] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:11,394] INFO app: Test API called
+[2026-04-16 01:36:11,395] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:12,252] INFO app: Test API called
+[2026-04-16 01:36:12,253] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:13,070] INFO app: Test API called
+[2026-04-16 01:36:13,070] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:14,352] INFO app: Test API called
+[2026-04-16 01:36:14,353] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:15,465] INFO app: Test API called
+[2026-04-16 01:36:15,467] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:16,490] INFO app: Test API called
+[2026-04-16 01:36:16,491] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:17,437] INFO app: Test API called
+[2026-04-16 01:36:17,438] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:18,414] INFO app: Test API called
+[2026-04-16 01:36:18,415] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:19,216] INFO app: Test API called
+[2026-04-16 01:36:19,216] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:19,968] INFO app: Test API called
+[2026-04-16 01:36:19,968] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:20,848] INFO app: Test API called
+[2026-04-16 01:36:20,849] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:21,750] INFO app: Test API called
+[2026-04-16 01:36:21,751] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:22,521] INFO app: Test API called
+[2026-04-16 01:36:22,521] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:23,316] INFO app: Test API called
+[2026-04-16 01:36:23,317] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:24,049] INFO app: Test API called
+[2026-04-16 01:36:24,049] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:24,707] INFO app: Test API called
+[2026-04-16 01:36:24,708] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:25,372] INFO app: Test API called
+[2026-04-16 01:36:25,373] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:25,833] INFO app: Test API called
+[2026-04-16 01:36:25,834] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:26,436] INFO app: Test API called
+[2026-04-16 01:36:26,436] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:27,099] INFO app: Test API called
+[2026-04-16 01:36:27,100] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:27,536] INFO app: Test API called
+[2026-04-16 01:36:27,537] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:28,182] INFO app: Test API called
+[2026-04-16 01:36:28,183] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:39,489] INFO app: Test API called
+[2026-04-16 01:36:39,491] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:40,179] INFO app: Test API called
+[2026-04-16 01:36:40,179] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:40,701] INFO app: Test API called
+[2026-04-16 01:36:40,701] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:41,491] INFO app: Test API called
+[2026-04-16 01:36:41,494] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:42,065] INFO app: Test API called
+[2026-04-16 01:36:42,066] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:42,411] INFO app: Test API called
+[2026-04-16 01:36:42,412] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:42,775] INFO app: Test API called
+[2026-04-16 01:36:42,775] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:43,130] INFO app: Test API called
+[2026-04-16 01:36:43,131] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:44,081] INFO app: Test API called
+[2026-04-16 01:36:44,082] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:36:44,509] INFO app: Test API called
+[2026-04-16 01:36:44,510] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:06,280] INFO app: Test API called
+[2026-04-16 01:37:06,283] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:07,054] INFO app: Test API called
+[2026-04-16 01:37:07,055] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:07,615] INFO app: Test API called
+[2026-04-16 01:37:07,616] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:08,521] INFO app: Test API called
+[2026-04-16 01:37:08,525] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:09,010] INFO app: Test API called
+[2026-04-16 01:37:09,010] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:09,409] INFO app: Test API called
+[2026-04-16 01:37:09,410] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:09,801] INFO app: Test API called
+[2026-04-16 01:37:09,802] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:10,410] INFO app: Test API called
+[2026-04-16 01:37:10,411] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:10,900] INFO app: Test API called
+[2026-04-16 01:37:10,901] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:11,726] INFO app: Test API called
+[2026-04-16 01:37:11,727] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:12,546] INFO app: Test API called
+[2026-04-16 01:37:12,547] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:13,667] INFO app: Test API called
+[2026-04-16 01:37:13,668] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:14,228] INFO app: Test API called
+[2026-04-16 01:37:14,229] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:14,940] INFO app: Test API called
+[2026-04-16 01:37:14,941] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:15,578] INFO app: Test API called
+[2026-04-16 01:37:15,579] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:16,176] INFO app: Test API called
+[2026-04-16 01:37:16,177] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:16,809] INFO app: Test API called
+[2026-04-16 01:37:16,809] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:17,390] INFO app: Test API called
+[2026-04-16 01:37:17,390] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:17,967] INFO app: Test API called
+[2026-04-16 01:37:17,968] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:18,518] INFO app: Test API called
+[2026-04-16 01:37:18,518] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:19,082] INFO app: Test API called
+[2026-04-16 01:37:19,083] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:19,472] INFO app: Test API called
+[2026-04-16 01:37:19,473] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:20,203] INFO app: Test API called
+[2026-04-16 01:37:20,205] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:22,233] INFO app: Test API called
+[2026-04-16 01:37:22,233] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:22,682] INFO app: Test API called
+[2026-04-16 01:37:22,683] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:23,057] INFO app: Test API called
+[2026-04-16 01:37:23,058] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:24,423] INFO app: Test API called
+[2026-04-16 01:37:24,426] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:25,009] INFO app: Test API called
+[2026-04-16 01:37:25,010] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:25,378] INFO app: Test API called
+[2026-04-16 01:37:25,379] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:25,936] INFO app: Test API called
+[2026-04-16 01:37:25,937] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:26,663] INFO app: Test API called
+[2026-04-16 01:37:26,664] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:27,516] INFO app: Test API called
+[2026-04-16 01:37:27,517] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:28,899] INFO app: Test API called
+[2026-04-16 01:37:28,900] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:29,986] INFO app: Test API called
+[2026-04-16 01:37:29,987] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:30,405] INFO app: Test API called
+[2026-04-16 01:37:30,405] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:30,764] INFO app: Test API called
+[2026-04-16 01:37:30,765] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:31,169] INFO app: Test API called
+[2026-04-16 01:37:31,170] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:31,767] INFO app: Test API called
+[2026-04-16 01:37:31,768] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:34,656] INFO app: Test API called
+[2026-04-16 01:37:34,658] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:35,207] INFO app: Test API called
+[2026-04-16 01:37:35,208] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:36,362] INFO app: Test API called
+[2026-04-16 01:37:36,364] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:37,111] INFO app: Test API called
+[2026-04-16 01:37:37,111] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:38,188] INFO app: Test API called
+[2026-04-16 01:37:38,188] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:38,835] INFO app: Test API called
+[2026-04-16 01:37:38,835] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:39,656] INFO app: Test API called
+[2026-04-16 01:37:39,658] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:40,394] INFO app: Test API called
+[2026-04-16 01:37:40,396] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:41,135] INFO app: Test API called
+[2026-04-16 01:37:41,136] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:42,699] INFO app: Test API called
+[2026-04-16 01:37:42,700] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:43,613] INFO app: Test API called
+[2026-04-16 01:37:43,614] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:44,955] INFO app: Test API called
+[2026-04-16 01:37:44,956] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:45,573] INFO app: Test API called
+[2026-04-16 01:37:45,574] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:47,270] INFO app: Test API called
+[2026-04-16 01:37:47,271] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:47,768] INFO app: Test API called
+[2026-04-16 01:37:47,770] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:49,534] INFO app: Test API called
+[2026-04-16 01:37:49,536] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:54,191] INFO app: Test API called
+[2026-04-16 01:37:54,192] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:54,982] INFO app: Test API called
+[2026-04-16 01:37:54,984] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:37:55,844] INFO app: Test API called
+[2026-04-16 01:37:55,845] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:38:01,685] INFO app: Test API called
+[2026-04-16 01:38:01,686] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:38:02,506] INFO app: Test API called
+[2026-04-16 01:38:02,508] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:38:07,309] INFO app: Test API called
+[2026-04-16 01:38:07,310] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:38:08,803] INFO app: Test API called
+[2026-04-16 01:38:08,805] INFO django.server: "GET /test-api/ HTTP/1.1" 200 53
+[2026-04-16 01:55:09,693] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-04-16 01:55:22,680] ERROR django.request: Internal Server Error: /test-api/
+Traceback (most recent call last):
+  File "/Users/tejasrireddyanugula/Desktop/myproject/venv/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tejasrireddyanugula/Desktop/myproject/venv/lib/python3.11/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tejasrireddyanugula/Desktop/myproject/venv/lib/python3.11/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tejasrireddyanugula/Desktop/myproject/venv/lib/python3.11/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tejasrireddyanugula/Desktop/myproject/venv/lib/python3.11/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tejasrireddyanugula/Desktop/myproject/venv/lib/python3.11/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/tejasrireddyanugula/Desktop/myproject/venv/lib/python3.11/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/Users/tejasrireddyanugula/Desktop/myproject/venv/lib/python3.11/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tejasrireddyanugula/Desktop/myproject/venv/lib/python3.11/site-packages/rest_framework/decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tejasrireddyanugula/Desktop/myproject/contacts/views.py", line 17, in test_api
+    logger.info("Test API called")
+    ^^^^^^
+NameError: name 'logger' is not defined
+[2026-04-16 01:55:22,683] ERROR django.server: "GET /test-api/ HTTP/1.1" 500 90291
